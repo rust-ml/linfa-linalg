@@ -8,6 +8,9 @@
   are now computed from the largest singular value.
 - SVD: making a negative singular value positive zeroed the matching column of `U` instead of
   negating it.
+### Changed
+- Raise the minimum supported Rust version to 1.88: the current versions of the dependencies no
+  longer build with 1.65.
 
 ## [0.2.1] - 2025-05-14
 
